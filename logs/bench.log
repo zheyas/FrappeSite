@@ -1,0 +1,256 @@
+2025-08-08 17:48:36,004 DEBUG cd frappe-bench && python3.11 -m venv env
+2025-08-08 17:48:37,896 DEBUG cd frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-08 17:48:38,868 DEBUG cd frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-08-08 17:48:40,324 LOG Getting frappe
+2025-08-08 17:48:40,324 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-08-08 17:48:47,473 LOG Installing frappe
+2025-08-08 17:48:47,474 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe 
+2025-08-08 17:49:15,287 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-08 17:49:18,926 WARNING cd /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe && yarn install --check-files executed with exit code 1
+2025-08-08 17:49:19,955 ERROR There was a problem while creating frappe-bench
+2025-08-08 18:00:02,214 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --verbose --site all backup
+2025-08-08 18:04:00,690 WARNING /Library/Frameworks/Python.framework/Versions/3.10/bin/bench init --frappe-branch version-15 frappe-bench --python python3.11 executed with exit code 1
+2025-08-08 18:04:26,250 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench init --frappe-branch version-15 frappe-bench --python python3.11
+2025-08-08 18:04:28,712 DEBUG cd frappe-bench && python3.11 -m venv env
+2025-08-08 18:04:36,549 DEBUG cd frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-08 18:04:38,987 DEBUG cd frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-08-08 18:04:41,232 LOG Getting frappe
+2025-08-08 18:04:41,233 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-08-08 18:04:46,967 LOG Installing frappe
+2025-08-08 18:04:46,968 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench/frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/evgenijasakov/Frappe/frappe-bench/frappe-bench/apps/frappe 
+2025-08-08 18:06:38,747 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-08 18:07:12,251 DEBUG cd frappe-bench && bench build
+2025-08-08 18:07:23,392 LOG setting up backups
+2025-08-08 18:08:42,811 LOG backups were set up
+2025-08-08 18:08:42,814 INFO Bench frappe-bench initialized
+2025-08-08 18:10:16,177 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench new-site mysite.local --db-type postgres
+2025-08-08 18:11:35,914 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench get-app --branch version-15 frappe
+2025-08-08 18:14:08,109 INFO App moved from apps/frappe to archived/apps/frappe-2025-08-08
+2025-08-08 18:14:08,146 LOG Getting frappe
+2025-08-08 18:14:08,146 DEBUG cd ./apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-08-08 18:14:26,693 LOG Installing frappe
+2025-08-08 18:14:26,694 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe 
+2025-08-08 18:14:30,912 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-08 18:14:36,238 DEBUG bench build --app frappe
+2025-08-08 18:14:36,369 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench build --app frappe
+2025-08-08 18:15:52,471 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench get-app --branch version-15 frappe
+2025-08-08 18:15:55,762 INFO App moved from apps/frappe to archived/apps/frappe-2025-08-08_1
+2025-08-08 18:15:55,801 LOG Getting frappe
+2025-08-08 18:15:55,801 DEBUG cd ./apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-08-08 18:16:04,411 LOG Installing frappe
+2025-08-08 18:16:04,412 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe 
+2025-08-08 18:16:06,019 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-08 18:16:08,703 WARNING cd /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe && yarn install --check-files executed with exit code 1
+2025-08-08 18:16:08,704 WARNING /Library/Frameworks/Python.framework/Versions/3.10/bin/bench get-app --branch version-15 frappe executed with exit code 1
+2025-08-08 18:16:51,967 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench new-site mysite.local --db-type postgres
+2025-08-08 18:20:12,904 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres
+2025-08-08 18:20:30,347 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 18:20:31,632 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 18:20:31,632 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 18:20:31,632 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 18:20:31,635 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 18:33:15,547 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench build
+2025-08-08 18:33:26,428 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 18:33:27,347 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 18:33:27,358 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 18:33:27,358 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 18:33:27,369 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 19:08:15,698 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench build
+2025-08-08 19:13:31,223 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench build
+2025-08-08 19:15:07,964 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench restart
+2025-08-08 19:15:15,255 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 19:16:51,155 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 19:16:51,452 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 19:16:51,459 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 19:16:51,464 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 19:16:51,469 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 19:18:04,926 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench stop
+2025-08-08 19:18:11,082 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 19:18:11,362 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 19:18:11,363 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 19:18:11,363 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 19:18:11,366 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 19:19:36,851 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 19:19:37,134 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 19:19:37,134 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 19:19:37,141 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 19:19:37,154 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 19:22:43,023 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local install-app erpnext
+2025-08-08 19:23:13,665 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 19:26:43,279 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 19:26:43,969 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local install-app erpnext
+2025-08-08 19:26:59,809 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 19:28:40,065 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 19:29:23,425 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 19:29:29,433 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 19:29:46,941 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local
+2025-08-08 19:29:47,392 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 19:30:32,326 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local
+2025-08-08 19:30:32,768 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 19:30:40,852 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local
+2025-08-08 19:30:41,192 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 19:30:52,571 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local --force
+2025-08-08 19:31:41,435 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local --force --no-backup
+2025-08-08 19:32:15,482 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local --force --no-backup
+2025-08-08 19:42:24,580 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 19:42:51,764 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 19:46:28,203 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 19:47:39,926 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres
+2025-08-08 19:48:39,060 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres
+2025-08-08 19:54:09,509 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres --db-name mysite --db-user evgenijasakov
+2025-08-08 19:54:28,887 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres --db-root-username evgenijasakov
+2025-08-08 19:54:43,787 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local uninstall-app frappe
+2025-08-08 19:58:27,210 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres --db-name mysite --db-user frappe --db-password frappe
+2025-08-08 19:59:06,848 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres --db-root-username evgenijasakov --db-password UsKatIk2**4
+2025-08-08 19:59:17,780 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local
+2025-08-08 19:59:42,298 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local --force
+2025-08-08 20:00:42,371 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local --force --db-root-username evgenijasakov --db-root-database postgres
+2025-08-08 20:01:15,881 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench drop-site mysite.local --force --db-root-username evgenijasakov
+2025-08-08 20:01:47,968 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres --db-root-username evgenijasakov --db-password UsKatIk2**4
+2025-08-08 20:04:28,640 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:04:59,708 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:04:59,975 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:04:59,975 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:04:59,978 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:05:00,007 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:05:29,903 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:05:30,194 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:05:30,194 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:05:30,203 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:05:30,203 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:06:26,111 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench setup requirements
+2025-08-08 20:06:26,116 DEBUG /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-08 20:06:26,792 LOG Installing frappe
+2025-08-08 20:06:26,793 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe 
+2025-08-08 20:06:28,634 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-08 20:06:31,156 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench setup node
+2025-08-08 20:06:31,159 WARNING /Users/evgenijasakov/Frappe/.venv/bin/bench setup node executed with exit code 2
+2025-08-08 20:06:31,696 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench build
+2025-08-08 20:06:56,149 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:06:56,433 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:06:56,434 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:06:56,434 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:06:56,440 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:08:56,432 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule --debug
+2025-08-08 20:09:26,802 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker --debug
+2025-08-08 20:09:35,067 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench setup env
+2025-08-08 20:09:35,121 DEBUG python3 -m venv env
+2025-08-08 20:09:37,566 DEBUG /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-08 20:09:38,845 DEBUG /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-08-08 20:09:39,372 DEBUG /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e ./apps/frappe
+2025-08-08 20:10:07,717 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench setup requirements
+2025-08-08 20:10:07,721 DEBUG /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-08 20:10:08,286 LOG Installing frappe
+2025-08-08 20:10:08,287 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe 
+2025-08-08 20:10:09,541 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-08 20:11:10,492 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 20:11:24,424 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local schedule
+2025-08-08 20:11:37,697 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:11:37,999 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:11:37,999 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:11:38,010 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:11:38,018 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:13:16,061 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:13:16,364 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:13:16,365 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:13:16,370 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:13:16,373 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:13:43,122 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:13:43,425 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:13:43,429 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:13:43,429 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:13:43,429 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:15:50,848 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench use mysite.local
+2025-08-08 20:16:02,555 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:16:02,858 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:16:02,858 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:16:02,861 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:16:02,861 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:16:35,632 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench start
+2025-08-08 20:16:36,032 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench serve --port 8000
+2025-08-08 20:16:36,033 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench watch
+2025-08-08 20:16:36,034 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench schedule
+2025-08-08 20:16:36,050 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench worker
+2025-08-08 20:16:41,727 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --verbose start
+2025-08-08 20:16:42,018 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench serve --port 8000
+2025-08-08 20:16:42,021 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench schedule
+2025-08-08 20:16:42,034 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench worker
+2025-08-08 20:16:42,043 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench watch
+2025-08-08 20:16:47,251 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --log-level DEBUG start
+2025-08-08 20:17:02,500 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --site mysite.local serve
+2025-08-08 20:20:03,228 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 20:20:03,543 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 20:20:03,543 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 20:20:03,543 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 20:20:03,551 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 20:39:41,241 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-name frappedb --db-user frappeuser --db-password пароль_для_базы --admin-password admin
+2025-08-08 20:40:02,482 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 21:34:53,563 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local uninstall
+2025-08-08 21:35:34,648 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 21:37:19,363 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 21:37:32,033 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 21:38:22,111 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres
+2025-08-08 21:42:57,490 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench restart
+2025-08-08 21:43:01,990 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 21:43:02,362 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 21:43:02,364 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 21:43:02,364 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 21:43:02,372 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 21:44:14,969 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-08 21:44:15,331 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-08 21:44:15,346 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-08 21:44:15,346 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-08 21:44:15,346 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-08 21:52:14,916 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 21:54:11,136 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 21:58:31,926 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 22:02:42,388 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local migrate
+2025-08-08 22:03:18,831 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 22:03:23,081 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local reinstall
+2025-08-08 22:03:53,296 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local clear-cache
+2025-08-08 22:03:53,704 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local clear-website-cache
+2025-08-08 22:05:49,402 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local sql
+2025-08-08 22:06:03,047 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench remove-site mysite.local
+2025-08-08 22:08:56,040 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local console
+2025-08-08 22:09:05,586 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench site delete mysite.local
+2025-08-08 22:10:07,022 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local uninstall
+2025-08-08 22:10:25,456 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --version
+2025-08-08 22:10:29,820 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local
+2025-08-08 22:14:10,172 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-site mysite.local --db-type postgres
+2025-08-08 22:16:57,354 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --version
+2025-08-08 22:20:51,087 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local console
+2025-08-09 00:00:02,585 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --verbose --site all backup
+2025-08-09 00:04:34,710 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-app clients
+2025-08-09 00:04:34,714 LOG creating new app clients
+2025-08-09 00:05:57,800 LOG Installing clients
+2025-08-09 00:05:57,802 DEBUG cd /Users/evgenijasakov/Frappe/frappe-bench && /Users/evgenijasakov/Frappe/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/evgenijasakov/Frappe/frappe-bench/apps/clients 
+2025-08-09 00:05:59,057 DEBUG bench build --app clients
+2025-08-09 00:05:59,163 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench build --app clients
+2025-08-09 00:06:22,616 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench new-doctype Client --app clients
+2025-08-09 00:08:43,093 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-09 00:08:43,415 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-09 00:08:43,415 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-09 00:08:43,419 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-09 00:08:43,433 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-09 00:22:14,716 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench --site mysite.local install-app clients
+2025-08-09 00:22:33,334 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench restart
+2025-08-09 06:00:01,829 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --verbose --site all backup
+2025-08-09 18:00:01,677 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --verbose --site all backup
+2025-08-09 18:57:32,352 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-09 18:58:14,892 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-09 18:58:15,168 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-09 18:58:15,168 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-09 18:58:15,169 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-09 18:58:15,180 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-09 18:59:03,831 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-09 18:59:04,128 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-09 18:59:04,135 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-09 18:59:04,146 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-09 18:59:04,155 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-10 06:00:01,944 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --verbose --site all backup
+2025-08-10 11:41:18,207 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench start
+2025-08-10 11:41:19,840 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench serve --port 8000
+2025-08-10 11:41:19,841 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench watch
+2025-08-10 11:41:19,849 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench schedule
+2025-08-10 11:41:19,850 INFO /Users/evgenijasakov/Frappe/.venv/bin/bench worker
+2025-08-10 12:00:02,614 INFO /Library/Frameworks/Python.framework/Versions/3.10/bin/bench --verbose --site all backup

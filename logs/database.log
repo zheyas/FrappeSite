@@ -1,0 +1,16 @@
+2025-08-08 23:33:51,131 WARNING database DDL Query made to DB:
+create table "tabClient" (
+			name varchar(140) primary key,
+			creation timestamp(6),
+			modified timestamp(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus smallint not null default '0',
+			idx bigint not null default '0',
+			"_user_tags" text,
+"_comments" text,
+"_assign" text,
+"_liked_by" text
+			)
+2025-08-08 23:42:27,778 WARNING database DDL Query made to DB:
+ALTER TABLE "tabClient" ADD COLUMN "client_name" varchar(140), ADD COLUMN "inn" varchar(140), ADD COLUMN "kpp" varchar(140), ADD COLUMN "address" text
